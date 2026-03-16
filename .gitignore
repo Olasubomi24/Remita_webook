@@ -1,0 +1,9 @@
+# Environment files
+.env
+.env.production
+.env.local
+.env.*.local
+
+# Keep .env.example if you want it tracked
+!.env.example
+
